@@ -119,7 +119,7 @@ export const caseStudies: CaseStudy[] = [
 ];
 
 export const experiences = [
-  { company: 'SQE.io', role: 'Software Engineer Intern', period: 'Oct 2025 – Jul 2026', location: 'San Francisco, CA', caseId: 'sqe', summary: 'Production AI agents, a reusable FastAPI platform, and evaluations for task success and grounded responses.', outcome: '+29% task completion · −36% unsupported responses' },
+  { company: 'SQE.io', role: 'Software Engineer Intern', period: 'Oct 2025 – Present', location: 'San Francisco, CA', caseId: 'sqe', summary: 'Production AI agents, a reusable FastAPI platform, and evaluations for task success and grounded responses.', outcome: '+29% task completion · −36% unsupported responses' },
   { company: 'Cover Re · Re Protocol', role: 'Software Engineer Intern', period: 'Dec 2025 – Mar 2026', location: 'San Francisco, CA', caseId: 're', summary: 'Financial data ingestion and reconciliation for AI-assisted risk analysis, with automated testing and delivery.', outcome: '$90M+ tracked assets · +30% data consistency' },
   { company: 'Closet Mate', role: 'Software Engineer Intern', period: 'Jun 2025 – Dec 2025', location: 'Worcester, MA', caseId: 'closetmate', summary: 'Computer vision, image-processing optimization, and AWS inference performance while leading three developers.', outcome: '−28% P95 inference latency · −35% processing time' },
   { company: 'Venturly', role: 'Founder & Lead Engineer', period: 'Mar 2025 – Dec 2025', location: 'Worcester, MA', caseId: 'venturly', summary: 'Took a milestone-based funding platform from concept to pilot onboarding, with traceable transactions and AWS deployment.', outcome: '10 pilot startup teams · $5,000 grant' },
