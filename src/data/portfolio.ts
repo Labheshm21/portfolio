@@ -3,7 +3,7 @@ export const profile = {
   email: 'labheshmahajan01@gmail.com',
   github: 'https://github.com/Labheshm21',
   linkedin: 'https://www.linkedin.com/in/labheshmahajan/',
-  resume: '/Labhesh-Mahajan-Resume.pdf',
+  resume: '/Revised resume (2).pdf',
 };
 
 export interface CaseStudy {

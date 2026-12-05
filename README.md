@@ -22,7 +22,7 @@ Tests inspect the production output, so run the build first. The build prerender
 - `src/components/Architecture.tsx`: conceptual SVG architecture and data pipelines.
 - `src/components/Gallery.tsx`: the original five-photo slider, loaded near the About section.
 - `src/index.css`: responsive design, font declarations, motion preferences, and focus states.
-- `public/Labhesh-Mahajan-Resume.pdf`: an unchanged copy of the supplied resume for the download link. Replace with a newer public-facing resume when needed.
+- `public/Revised resume (2).pdf`: the revised resume used by the download links.
 
 The AI Lab is explicitly in development. Do not add experimental results, a paper, or a demo until they exist. IncidentPilot's four-minute figure is a simulation target. Twinly is described as open-source contribution work. Professional diagrams are simplified overviews based on the supplied resume, not internal architecture documents.
 
